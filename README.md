@@ -7,8 +7,8 @@
 I engineer type-safe backend services, cross-platform desktop and web applications, and audit-ready software systems while growing toward a career in cybersecurity.
 
 [![Portfolio](https://img.shields.io/badge/Portfolio-shandev.tech-050506?style=for-the-badge&logo=vercel&logoColor=DCE4EE)](https://shandev.tech)
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-Connect-050506?style=for-the-badge&logo=linkedin&logoColor=DCE4EE)](https://www.linkedin.com/in/YOUR-LINKEDIN-HANDLE)
-[![Email](https://img.shields.io/badge/Email-Contact_Me-050506?style=for-the-badge&logo=gmail&logoColor=DCE4EE)](mailto:YOUR-EMAIL@example.com)
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-Connect-050506?style=for-the-badge&logo=linkedin&logoColor=DCE4EE)](https://www.linkedin.com/in/shanaka-dilsara-3a3055203)
+[![Email](https://img.shields.io/badge/Email-Contact_Me-050506?style=for-the-badge&logo=gmail&logoColor=DCE4EE)](mailto:shanakadilsara112@example.com)
 
 </div>
 
